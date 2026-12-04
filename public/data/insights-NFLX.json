@@ -1,0 +1,26 @@
+{
+  "ticker": "NFLX",
+  "symbol": "NFLX",
+  "asOf": "2026-10-28T20:00:00Z",
+  "currency": "USD",
+  "financialCurrency": "USD",
+  "synthetic": true,
+  "note": "MOCK DATA — sample /insights response for offline testing. Not real analyst figures.",
+  "recommendation": {
+    "recommendationKey": "hold",
+    "recommendationMean": 2.55,
+    "numberOfAnalystOpinions": 38
+  },
+  "priceTarget": {
+    "targetHighPrice": 78,
+    "targetLowPrice": 48,
+    "targetMeanPrice": 66.4,
+    "targetMedianPrice": 67
+  },
+  "financialHealth": {
+    "totalCash": 9300000000,
+    "totalDebt": 14500000000,
+    "revenueGrowth": 0.162,
+    "profitMargins": 0.245
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "META",
+  "symbol": "META",
+  "asOf": "2026-10-28T20:00:00Z",
+  "currency": "USD",
+  "financialCurrency": "USD",
+  "synthetic": true,
+  "note": "MOCK DATA — sample /insights response for offline testing. Not real analyst figures.",
+  "recommendation": {
+    "recommendationKey": "buy",
+    "recommendationMean": 1.62,
+    "numberOfAnalystOpinions": 62
+  },
+  "priceTarget": {
+    "targetHighPrice": 935,
+    "targetLowPrice": 480,
+    "targetMeanPrice": 790,
+    "targetMedianPrice": 800
+  },
+  "financialHealth": {
+    "totalCash": 58100000000,
+    "totalDebt": 49200000000,
+    "revenueGrowth": 0.222,
+    "profitMargins": 0.394
+  }
+}

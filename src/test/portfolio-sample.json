@@ -1,0 +1,62 @@
+{
+  "portfolioId": "BRlGC0UI",
+  "userId": "anonymous",
+  "cash": {
+    "EUR": 20000,
+    "INR": 300000,
+    "USD": 10000
+  },
+  "summary": {
+    "INR": {
+      "costBasis": 400,
+      "positions": [
+        {
+          "symbol": "META",
+          "quantity": 10,
+          "averageCost": 40,
+          "costBasis": 400,
+          "lotCount": 1
+        }
+      ]
+    },
+    "USD": {
+      "costBasis": 1800,
+      "positions": [
+        {
+          "symbol": "AAPL",
+          "quantity": 20,
+          "averageCost": 90,
+          "costBasis": 1800,
+          "lotCount": 2
+        }
+      ]
+    }
+  },
+  "lotCount": 3,
+  "lots": [
+    {
+      "lotId": "JghCPBYC",
+      "symbol": "META",
+      "tradeDate": "2023-01-18",
+      "quantity": 10,
+      "price": 40,
+      "currency": "INR"
+    },
+    {
+      "lotId": "yMMslUJD",
+      "symbol": "AAPL",
+      "tradeDate": "2023-11-18",
+      "quantity": 10,
+      "price": 80,
+      "currency": "USD"
+    },
+    {
+      "lotId": "kUTZt8S0",
+      "symbol": "AAPL",
+      "tradeDate": "2025-11-18",
+      "quantity": 10,
+      "price": 100,
+      "currency": "USD"
+    }
+  ]
+}

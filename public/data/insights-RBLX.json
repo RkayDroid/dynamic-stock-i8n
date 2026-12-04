@@ -1,0 +1,26 @@
+{
+  "ticker": "RBLX",
+  "symbol": "RBLX",
+  "asOf": "2026-10-28T20:00:00Z",
+  "currency": "USD",
+  "financialCurrency": "USD",
+  "synthetic": true,
+  "note": "MOCK DATA — sample /insights response for offline testing. Not real analyst figures.",
+  "recommendation": {
+    "recommendationKey": "buy",
+    "recommendationMean": 2.1,
+    "numberOfAnalystOpinions": 27
+  },
+  "priceTarget": {
+    "targetHighPrice": 95,
+    "targetLowPrice": 40,
+    "targetMeanPrice": 72,
+    "targetMedianPrice": 74
+  },
+  "financialHealth": {
+    "totalCash": 4300000000,
+    "totalDebt": 1700000000,
+    "revenueGrowth": 0.29,
+    "profitMargins": -0.21
+  }
+}

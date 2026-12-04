@@ -1,0 +1,21 @@
+{
+  "ticker": "BRK.A",
+  "symbol": "BRK-A",
+  "asOf": "2026-10-28T20:00:00Z",
+  "currency": "USD",
+  "financialCurrency": "USD",
+  "synthetic": true,
+  "note": "MOCK DATA — sample /insights response for offline testing. Not real analyst figures.",
+  "recommendation": {
+    "recommendationKey": "none",
+    "recommendationMean": null,
+    "numberOfAnalystOpinions": 2
+  },
+  "priceTarget": null,
+  "financialHealth": {
+    "totalCash": 347700000000,
+    "totalDebt": 127300000000,
+    "revenueGrowth": 0.05,
+    "profitMargins": 0.18
+  }
+}

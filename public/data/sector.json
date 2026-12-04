@@ -1,0 +1,49 @@
+{
+  "count": 11,
+  "sectors": [
+    {
+      "key": "basic-materials",
+      "name": "Basic Materials"
+    },
+    {
+      "key": "communication-services",
+      "name": "Communication Services"
+    },
+    {
+      "key": "consumer-cyclical",
+      "name": "Consumer Cyclical"
+    },
+    {
+      "key": "consumer-defensive",
+      "name": "Consumer Defensive"
+    },
+    {
+      "key": "energy",
+      "name": "Energy"
+    },
+    {
+      "key": "financial-services",
+      "name": "Financial Services"
+    },
+    {
+      "key": "healthcare",
+      "name": "Healthcare"
+    },
+    {
+      "key": "industrials",
+      "name": "Industrials"
+    },
+    {
+      "key": "real-estate",
+      "name": "Real Estate"
+    },
+    {
+      "key": "technology",
+      "name": "Technology"
+    },
+    {
+      "key": "utilities",
+      "name": "Utilities"
+    }
+  ]
+}

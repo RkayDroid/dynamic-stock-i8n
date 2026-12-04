@@ -1,0 +1,6 @@
+/* Global styles are intentionally minimal; MUI's CssBaseline + theme handle the rest. */
+html,
+body,
+#root {
+  min-height: 100%;
+}

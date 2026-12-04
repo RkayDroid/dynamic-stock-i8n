@@ -1,0 +1,26 @@
+{
+  "ticker": "AAPL",
+  "symbol": "AAPL",
+  "asOf": "2026-10-28T20:00:00Z",
+  "currency": "USD",
+  "financialCurrency": "USD",
+  "synthetic": true,
+  "note": "MOCK DATA — sample /insights response for offline testing. Not real analyst figures.",
+  "recommendation": {
+    "recommendationKey": "buy",
+    "recommendationMean": 1.95,
+    "numberOfAnalystOpinions": 41
+  },
+  "priceTarget": {
+    "targetHighPrice": 420,
+    "targetLowPrice": 250,
+    "targetMeanPrice": 372.5,
+    "targetMedianPrice": 375
+  },
+  "financialHealth": {
+    "totalCash": 65170000000,
+    "totalDebt": 101700000000,
+    "revenueGrowth": 0.081,
+    "profitMargins": 0.243
+  }
+}

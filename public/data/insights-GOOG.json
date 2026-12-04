@@ -1,0 +1,26 @@
+{
+  "ticker": "GOOG",
+  "symbol": "GOOG",
+  "asOf": "2026-10-28T20:00:00Z",
+  "currency": "USD",
+  "financialCurrency": "USD",
+  "synthetic": true,
+  "note": "MOCK DATA — sample /insights response for offline testing. Not real analyst figures.",
+  "recommendation": {
+    "recommendationKey": "strong_buy",
+    "recommendationMean": 1.45,
+    "numberOfAnalystOpinions": 56
+  },
+  "priceTarget": {
+    "targetHighPrice": 400,
+    "targetLowPrice": 280,
+    "targetMeanPrice": 362.4,
+    "targetMedianPrice": 365
+  },
+  "financialHealth": {
+    "totalCash": 95700000000,
+    "totalDebt": 28100000000,
+    "revenueGrowth": 0.138,
+    "profitMargins": 0.31
+  }
+}
